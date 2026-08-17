@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Bus Tracker</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #F0F8FF;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        .bus-list {
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .bus {
+            margin: 0 20px;
+            padding: 20px;
+            background-color: #E6E6FA;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .bus:hover {
+            background-color: #D8BFD8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>SMART BUS TRACKER</h1>
+
+    <div class="bus-list">
+
+        <div class="bus"
+             onclick="location.href='/bus1page'">
+            <h2>BUS 1</h2>
+            <p>LIVE TRACKING</p>
+        </div>
+
+        <div class="bus"
+             onclick="location.href='/bus2page'">
+            <h2>BUS 2</h2>
+            <p>STATIC INFO</p>
+        </div>
+
+        <div class="bus"
+             onclick="location.href='/bus3page'">
+            <h2>BUS 3</h2>
+            <p>STATIC INFO</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
